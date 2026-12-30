@@ -12,6 +12,8 @@ I work mainly with C++ and Python, with an interest in reproducible research env
 
 ## Open-source projects
 
+- **[Algorithm studies](https://github.com/gen740/algorithm)** — Algorithms for matrix multiplication, sorting, and FFTs, with data and proofs for checking operation counts.
+
 - **[HOSQ](https://github.com/CLI20-dev/hosq)** — A header-only C++20 library that decodes known parts of structured input using typed schemas, without first building a general-purpose DOM.
 
 - **[CLI20](https://github.com/CLI20-dev/cli20)** — A header-only C++20 command-line parser that defines arguments, options, and subcommands as a typed schema.
