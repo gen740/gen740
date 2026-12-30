@@ -12,12 +12,17 @@ I work mainly with C++ and Python, with an interest in reproducible research env
 
 ## Open-source projects
 
+### Research and scientific computing
+
 - **[Algorithm studies](https://github.com/gen740/algorithm)** — Algorithms for matrix multiplication, sorting, and FFTs, with data and proofs for checking operation counts.
+- **[Tsugumi](https://github.com/gen740/Tsugumi)** — A visual workbench for building reproducible analyses with AI agents and tracing results back to the code that produced them.
 
-- **[HOSQ](https://github.com/CLI20-dev/hosq)** — A header-only C++20 library that decodes known parts of structured input using typed schemas, without first building a general-purpose DOM.
+### C++ libraries
 
-- **[CLI20](https://github.com/CLI20-dev/cli20)** — A header-only C++20 command-line parser that defines arguments, options, and subcommands as a typed schema.
+- **[HOSQ](https://github.com/gen740/hosq)** — A header-only C++20 library for reading and writing JSON, TOML, YAML, and binary formats using C++ structs or a mutable DOM.
+- **[rexc](https://github.com/gen740/rexc)** — A C++20 regex library for UTF-8 text and raw bytes, with compile-time and runtime patterns.
+- **[fff](https://github.com/gen740/fff)** — A C and C++ library for fast, correctly rounded floating-point parsing and formatting.
+
+### Editor tools
 
 - **[SmoothCursor.nvim](https://github.com/gen740/SmoothCursor.nvim)** — A Neovim plugin that adds an animated sub-cursor to make cursor movement and scroll direction easier to follow.
-
-- **[Argo](https://github.com/gen740/Argo)** — An experimental C++ command-line argument parser using modules and metaprogramming for type-safe parsing.
